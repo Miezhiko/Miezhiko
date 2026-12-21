@@ -16,20 +16,20 @@
             </section>
             <section class="column">
                 <h3 class="field">Most used languages</h3>
-                <small>estimation from 48.6mb of code in 22695 edited files across 7599 commits</small>
+                <small>estimation from 49.7mb of code in 22743 edited files across 7608 commits</small>
                 <svg class="bar" xmlns="http://www.w3.org/2000/svg" width="920" height="8">
                     <mask id="languages-bar">
                         <rect x="0" y="0" width="920" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="399.08583504967146" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="399.08583504967146" y="0" width="313.0888909391285" height="8" fill="#89e051"/>
-                    <rect mask="url(#languages-bar)" x="712.1747259888" y="0" width="105.28880611230991" height="8" fill="#dea584"/>
-                    <rect mask="url(#languages-bar)" x="817.4635321011099" y="0" width="44.29655469039871" height="8" fill="#5e5086"/>
-                    <rect mask="url(#languages-bar)" x="861.7600867915086" y="0" width="27.627726422226488" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="889.3878132137351" y="0" width="11.071180851706393" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="900.4589940654414" y="0" width="10.905313889097231" height="8" fill="#555555"/>
-                    <rect mask="url(#languages-bar)" x="911.3643079545387" y="0" width="8.635692045461335" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="440.43325684277005" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="440.43325684277005" y="0" width="288.3244443847233" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="728.7577012274933" y="0" width="96.88751000922895" height="8" fill="#dea584"/>
+                    <rect mask="url(#languages-bar)" x="825.6452112367223" y="0" width="40.762005424986825" height="8" fill="#5e5086"/>
+                    <rect mask="url(#languages-bar)" x="866.407216661709" y="0" width="25.42323081724782" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="891.8304474789569" y="0" width="10.187779548373816" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="902.0182270273307" y="0" width="10.035147586882552" height="8" fill="#555555"/>
+                    <rect mask="url(#languages-bar)" x="912.0533746142132" y="0" width="7.946625385786682" height="8" fill="#f34b7d"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -41,7 +41,7 @@
                                 JavaScript
                             </div>
                             <small>
-                                <div>43.38%</div>
+                                <div>47.87%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -52,7 +52,7 @@
                                 Python
                             </div>
                             <small>
-                                <div>3%</div>
+                                <div>2.76%</div>
                             </small>
                         </div>
                     </section>
@@ -65,7 +65,7 @@
                                 Shell
                             </div>
                             <small>
-                                <div>34.03%</div>
+                                <div>31.34%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -76,7 +76,7 @@
                                 Agda
                             </div>
                             <small>
-                                <div>1.2%</div>
+                                <div>1.11%</div>
                             </small>
                         </div>
                     </section>
@@ -89,7 +89,7 @@
                                 Rust
                             </div>
                             <small>
-                                <div>11.44%</div>
+                                <div>10.53%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -100,7 +100,7 @@
                                 C
                             </div>
                             <small>
-                                <div>1.19%</div>
+                                <div>1.09%</div>
                             </small>
                         </div>
                     </section>
@@ -113,7 +113,7 @@
                                 Haskell
                             </div>
                             <small>
-                                <div>4.81%</div>
+                                <div>4.43%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -124,7 +124,7 @@
                                 C++
                             </div>
                             <small>
-                                <div>0.94%</div>
+                                <div>0.86%</div>
                             </small>
                         </div>
                     </section>
@@ -1169,7 +1169,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 21 Dec 2026, 10:07:51 (timezone Europe/Moscow) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 21 Dec 2026, 20:44:11 (timezone Europe/Moscow) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
